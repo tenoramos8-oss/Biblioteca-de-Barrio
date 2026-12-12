@@ -32,4 +32,4 @@ Usamos:
 4. *Devolver libro:* cambia el estado del libro a "disponible".
 5. *Listar por ingreso:* muestra todos los libros en el orden en que fueron cargados.
 6. *Listar ordenado por título:* muestra el catálogo ordenado alfabéticamente.
-7.
+ 
