@@ -30,6 +30,6 @@ Usamos:
 2. *Buscar libro:* ingresa un código y el sistema devuelve los datos del libro.
 3. *Prestar libro:* cambia el estado del libro a "no disponible".
 4. *Devolver libro:* cambia el estado del libro a "disponible".
-5. *Listar por ingreso:* muestra todos los libros en el orden en que fueron cargados.
-6. *Listar ordenado por título:* muestra el catálogo ordenado alfabéticamente.
+5. *Lista por ingreso:* muestra todos los libros en el orden en que fueron cargados.
+6. *Lista ordenado por título:* muestra el catálogo ordenado alfabéticamente.
  
